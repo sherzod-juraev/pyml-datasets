@@ -107,6 +107,7 @@ pyml-datasets = "pyml_datasets._cli:main"
 [project.urls]
 Homepage = "https://github.com/sherzod-juraev/pyml-datasets"
 Repository = "https://github.com/sherzod-juraev/pyml-datasets"
+Documentation = "https://pyml-datasets.readthedocs.io"
 Issues = "https://github.com/sherzod-juraev/pyml-datasets/issues"
 pyml = "https://github.com/sherzod-juraev/pyml"
 
