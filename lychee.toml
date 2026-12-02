@@ -1,0 +1,7 @@
+# Link check of the Markdown files (lychee). Run it with ``uv run nox -s markdown-links``.
+
+# The UCI page of superconductivity names this address as the origin of the data, and the notes
+# of the dataset repeat it as written. The server of NIMS does not answer (connection failed),
+# so the link check fails on a page that the repository does not control. Check it by hand
+# from time to time and remove this line when the address works again.
+exclude = ['^http://supercon\.nims\.go\.jp/']

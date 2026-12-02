@@ -24,6 +24,9 @@ jobs:
           cache-dependency-glob: uv.lock
 
       - name: Check the external links of the Markdown files
+        env:
+          # lychee reads the token and sends it to github.com, which refuses fewer requests.
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: uv run --locked --only-group nox nox -s markdown-links
 
       - name: Upload the report
