@@ -15,10 +15,10 @@ source. Only two licenses are accepted in this project:
 
 * `CC0 1.0 <https://creativecommons.org/publicdomain/zero/1.0/>`__, a public domain
   dedication. Nothing is required, but citing the creators is good practice.
-* `CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>`__. You may use and share the
-  data, also commercially, if you give credit, link the license and say if changes were
-  made. The citation on each dataset page and in ``get_info(name).citation`` is the credit,
-  and the changes are listed on the same page.
+* `CC BY 4.0 <https://creativecommons.org/licenses/by/4.0/>`__. The data may be used and
+  shared, also commercially, if credit is given, the license is linked and changes are
+  indicated. The citation on each dataset page and in ``get_info(name).citation`` is the
+  credit, and the changes are listed on the same page.
 
 .. include:: /_generated/license_table.inc
 
@@ -35,13 +35,13 @@ statement or with an unclear origin is not bundled, even if it is very well know
 For each dataset the repository keeps a short evidence file (``legal/evidence/<name>.md``)
 with the page that states the license and the date it was checked, and the automated check
 ``python -m scripts legal`` fails if any dataset lacks one. The rules are written in
-the contributing guide of the repository.
+``development/LICENSING.md``.
 
 .. important::
 
-   I am not a lawyer and this is not legal advice. The licenses were read at the source on
-   the dates in the evidence files. Licenses can change, so check the source yourself if it
-   matters for your use.
+   This is not legal advice. The licenses were read at the source on the dates in the
+   evidence files. A license can change at the source, so it should be checked again where it
+   matters.
 
 Removed datasets
 ----------------
@@ -53,12 +53,12 @@ state a license that allows redistribution, so they were removed in 0.2.0, see t
 Citation
 --------
 
-If you use a dataset in published work, cite its original authors. The references are in the
+Published work that uses a dataset should cite its original authors. The references are in the
 *Source and citation* section of every page in :doc:`datasets/index`.
 
 Takedown and corrections
 ------------------------
 
-If you hold the rights to a dataset here and the license, the attribution or the changes
-listed are wrong, or you do not want it distributed, write to
-juraevsherzod9943@gmail.com. It will be corrected or removed.
+A creator or rights holder of a bundled dataset may report a wrong license, attribution or
+list of changes, or object to its distribution, by writing to juraevsherzod9943@gmail.com. The
+dataset will be corrected or removed.

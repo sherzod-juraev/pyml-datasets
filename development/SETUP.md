@@ -106,8 +106,8 @@ uv sync --locked --all-groups         # every group
 uv sync --locked --only-group nox     # only one group, without the project
 ```
 
-`uv sync` makes `.venv` match the groups you ask for exactly, so it also **removes** the
-packages of the groups you did not name. `--locked` makes uv fail instead of changing
+`uv sync` makes `.venv` match the requested groups exactly, so it also **removes** the
+packages of the groups that are not named. `--locked` makes uv fail instead of changing
 `uv.lock` when it is out of date. Without it, `uv sync` and `uv run` update the lock file
 silently.
 
@@ -129,7 +129,7 @@ uv lock --upgrade-package ruff         # move one package only
 ```
 
 Commit `uv.lock` together with the `pyproject.toml` change. The CI uses `--locked`, so a
-forgotten `uv lock` turns the checks red. After an upgrade, run `nox` before you commit: a new
+forgotten `uv lock` turns the checks red. After an upgrade, run `nox` before committing: a new
 version can bring new lint rules or warnings (pytest runs with `filterwarnings = ["error"]`).
 
 Two things are outside the lock: the `[build-system]` requirement (`setuptools`), which
@@ -191,8 +191,8 @@ uv run --locked --only-group nox nox -s tests -- -k penguins   # arguments after
 uv run --locked --only-group nox nox -R                    # reuse the existing environments
 ```
 
-If `nox` is already available in your shell (for example after `uv sync --group nox`), you
-can drop the `uv run --locked --only-group nox` prefix and type `nox -s lint`.
+Where `nox` is already available in the shell (for example after `uv sync --group nox`), the
+`uv run --locked --only-group nox` prefix can be dropped: `nox -s lint`.
 
 ## Continuous integration
 

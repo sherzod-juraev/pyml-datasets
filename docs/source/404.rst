@@ -1,7 +1,7 @@
 :orphan:
 
-Oops! This page took a detour
-=============================
+Page not found
+==============
 
 .. raw:: html
 
@@ -19,13 +19,10 @@ Oops! This page took a detour
      </svg>
    </div>
 
-**We couldn't find the page you were looking for.**
+**The requested page does not exist.**
 
-Don't worry, these things happen. The page might have moved, been
-renamed, or perhaps there is a tiny typo in the URL. Either way, we
-are here to help you get back on track.
+The page may have been moved or renamed, or the address may contain a typo.
 
 .. tip::
 
-   **Quick Tip:** You can always click the **pyml-datasets** logo in the
-   top-left corner of your screen to jump straight back to our homepage.
+   The **pyml-datasets** logo in the top-left corner leads back to the home page.

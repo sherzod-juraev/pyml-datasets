@@ -48,8 +48,8 @@ see `scripts/recipes/credit_card_default.py`): check the shape, the dtypes, the 
 values and the variable descriptions, and save `ucimlrepo_version` in `extras`. Do not
 import pandas in a recipe, use the methods of the frames that `ucimlrepo` returns. Missing
 values become `NaN`, categories become integer codes. Values that the source does not
-document stay as they are and are described in `notes`. Check the shape and the values you
-expect, so a silent change at the source is noticed. A recipe knows nothing about licenses.
+document stay as they are and are described in `notes`. Check the expected shape and
+values, so a silent change at the source is noticed. A recipe knows nothing about licenses.
 
 **5. Build the data file and generate.**
 
@@ -71,15 +71,19 @@ dataset module is imported when the dataset is first used, not by `import pyml_d
 dataset costs nothing at import time. Running `gen` again changes nothing when nothing changed.
 
 **6. Fill in the facts and the evidence.** Write `tests/expected/seeds.py` from the source
-documentation. A fact that is not on the page of the source (for example class counts) is
-checked against the original file, and where it comes from is noted in a comment. Then write
-the documentation page (`gen` adds it to the toctree) and `legal/evidence/seeds.md`,
-and finish the evidence: open the license page in a browser, save it to the Wayback Machine,
-open the saved copy to see that it shows the license, put the link in `Archive` and your
-name and the date in `Maintainer check`. Write the date in UTC (rule 1 of the
-[admission policy](LICENSING.md#admission-policy)): `date -u +%F` on Linux and macOS, `(Get-Date).ToUniversalTime().ToString("yyyy-MM-dd")`
-in PowerShell. Do this before you open the pull request: `legal` fails while either
-of them is missing or `pending`.
+documentation. A fact that is not on the page of the source (for example class counts) is checked
+against the original file, and where it comes from is noted in a comment. Then write the
+documentation page (`gen` adds it to the toctree) and `legal/evidence/seeds.md`. To finish the
+evidence:
+
+1. Open the license page in a browser and save it to the Wayback Machine.
+2. Open the saved copy and check that it shows the license.
+3. Put its link in `Archive`, and the name of the maintainer and the date in `Maintainer check`.
+
+The date is written in UTC (rule 1 of the
+[admission policy](LICENSING.md#admission-policy)): `date -u +%F` on Linux and macOS,
+`(Get-Date).ToUniversalTime().ToString("yyyy-MM-dd")` in PowerShell. All of this is done before
+the pull request is opened, because `legal` fails while either field is missing or `pending`.
 
 **7. Check everything.**
 
@@ -89,5 +93,5 @@ uv run -m scripts check    # fails on TODO, missing evidence, license mismatch, 
 uv run --locked --only-group nox nox    # lint, types, docstrings, legal, markdown, tests, docs, package
 ```
 
-You do not write tests for a normal dataset: the contract, integrity, missing-value and
+A normal dataset needs no new tests: the contract, integrity, missing-value and
 legal tests run for it automatically. Add a test only for something special about it.
