@@ -113,7 +113,7 @@ def _new(args: argparse.Namespace) -> int:
     _console.print_table(f"Created the files of {args.name}", ["File", "What goes into it"], rows)
     _console.note("Search for TODO and fill the files in, then run:")
     _console.note(f"  python -m scripts refresh {args.name}")
-    _console.note("The steps are in CONTRIBUTING.md, 'Adding a dataset'.")
+    _console.note("The steps are in development/ADDING-A-DATASET.md.")
     return 0
 
 

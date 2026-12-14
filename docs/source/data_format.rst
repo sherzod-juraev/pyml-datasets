@@ -75,6 +75,6 @@ match it, that class labels are ``0 .. n_classes - 1`` and that categorical code
 Adding a dataset
 ----------------
 
-The steps are in ``CONTRIBUTING.md``, section *Adding a dataset*. In short:
+The steps are in ``development/ADDING-A-DATASET.md``. In short:
 ``uv run -m scripts new`` creates the files, you fill in the facts, build the file and run
 ``uv run -m scripts gen`` (or ``uv run -m scripts refresh``), then the Nox sessions.

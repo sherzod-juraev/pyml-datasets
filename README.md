@@ -28,8 +28,8 @@ This is a personal project. I am a student, and I made it for my own library, py
 learn how to package data properly. It is **not** a community project: I am not looking for
 collaborators or contributors, and I may not answer issues or pull requests quickly, or at
 all. You are welcome to use it, fork it and take it in your own direction; the code is MIT.
-[CONTRIBUTING.md](CONTRIBUTING.md) explains how the project is built, mostly so that I
-remember it myself.
+[CONTRIBUTING.md](CONTRIBUTING.md) and the [development guides](development/README.md) explain
+how the project is built, mostly so that I remember it myself.
 
 I made a mistake that you should know about. Version 0.1.0 included three datasets
 (Diabetes, Linnerud and California Housing) whose redistribution terms I could not confirm.

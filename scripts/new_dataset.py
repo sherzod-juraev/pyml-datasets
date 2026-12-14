@@ -7,7 +7,8 @@ Run it from the repository root with the ``new`` command::
 It creates the dataset module, the build recipe, the expected facts for the tests, the
 documentation page and the legal evidence file. It never overwrites an existing file. The
 files contain ``TODO`` markers that ``python -m scripts legal`` rejects, so a dataset
-cannot be finished by accident. The steps that follow are in ``CONTRIBUTING.md``.
+cannot be finished by accident. The steps that follow are in
+``development/ADDING-A-DATASET.md``.
 """
 
 import re
