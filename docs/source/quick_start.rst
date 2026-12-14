@@ -7,7 +7,7 @@ Loading a dataset
 Every dataset has a loader named ``load_<name>``. It returns a
 :class:`~pyml_datasets.Dataset`:
 
-.. code-block:: pycon
+.. doctest::
 
    >>> from pyml_datasets import load_wine
    >>> data = load_wine()
@@ -60,11 +60,11 @@ License, citation and missing values
 Every dataset carries its license and its citation. They can also be read without loading
 the data:
 
-.. code-block:: pycon
+.. doctest::
 
    >>> from pyml_datasets import get_info, list_datasets
    >>> list_datasets("classification")[:3]
-   ('breast_cancer', 'digits', 'iris')
+   ('adult', 'bank_marketing', 'breast_cancer')
    >>> get_info("penguins").license
    'CC0-1.0'
 
@@ -77,7 +77,7 @@ Unpacking
 
 A ``Dataset`` yields ``X`` and then ``y`` when iterated, so both styles work:
 
-.. code-block:: pycon
+.. doctest::
 
    >>> from pyml_datasets import load_iris
    >>> data = load_iris()

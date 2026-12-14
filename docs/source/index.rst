@@ -21,8 +21,7 @@ Each dataset is described in the :doc:`datasets/index` section, with its
 source, citation, and license. A file is read from disk only when its
 ``load_*`` function is called, so importing the package stays cheap.
 
-Originally built to support the `pyml <https://github.com/sherzod-juraev/pyml>`_
-project, but it is a standalone package with no dependency on pyml.
+It is a standalone package with no dependency on pyml.
 
 .. grid:: 1 1 2 2
    :gutter: 3
