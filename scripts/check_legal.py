@@ -9,7 +9,7 @@ archived copy of the license page and the confirmation of the maintainer, so a m
 malformed ``Archive`` or ``Maintainer check`` is an error. Warnings are printed but do not
 fail the command: they are reminders, such as a license that was verified long ago.
 
-The rules are the admission policy of ``CONTRIBUTING.md``: only the licenses in
+The rules are the admission policy of ``development/LICENSING.md``: only the licenses in
 ``pyml_datasets._types.LICENSE_IDS`` are accepted, the license text must be in ``LICENSES/``,
 and each dataset needs an evidence file in ``legal/evidence/`` that states the same license.
 """
