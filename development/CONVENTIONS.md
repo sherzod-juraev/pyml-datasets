@@ -67,9 +67,9 @@ includes and `MANIFEST.json` are written by `uv run -m scripts gen`.
 
 ## Extending the project
 
-| I want to...                           | Where                                                                  |
+| Goal                                   | Where                                                                  |
 |:---------------------------------------|:-----------------------------------------------------------------------|
-| allow another license                  | Do not, without a long think. `LICENSE_IDS` in `pyml_datasets/_types.py`, add `LICENSES/<id>.txt`, `pyproject.toml` license expression, `_LICENSE_NAMES` in `scripts/_render.py`, `new_dataset.py` and [LICENSING.md](LICENSING.md) |
+| allow another license                  | Avoid it unless there is a strong reason. `LICENSE_IDS` in `pyml_datasets/_types.py`, add `LICENSES/<id>.txt`, `pyproject.toml` license expression, `_LICENSE_NAMES` in `scripts/_render.py`, `new_dataset.py` and [LICENSING.md](LICENSING.md) |
 | add a field that every dataset has     | `DatasetInfo` in `_types.py`, then `scripts/_render.py` to show it, then regenerate and rebuild (the `meta` array changes) |
 | change the file format                 | Bump `_FORMAT_VERSION` in `_loader.py` and `FORMAT_VERSION` in `scripts/_npz.py`, rebuild everything, write the change in the changelog |
 | add a new kind of task (e.g. clustering) | `TASKS` in `_types.py`, the dtype rules in `scripts/_npz.py`, the checks in `validate`, the loader doc |
