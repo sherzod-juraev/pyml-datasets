@@ -72,7 +72,6 @@ dev = [
 ]
 # --- Documentation tools --- #
 docs-lint = [
-    "doc8>=1.0.0",
     "rstcheck>=6.0.0",
     "sphinx-lint>=1.0.0",
 ]
@@ -98,6 +97,14 @@ docs-live = [
 nox = ["nox>=2026.2.9"]
 md-lint = ["rumdl>=0.3.4"]
 md-links = ["lychee-bin>=0.24.2"]
+
+# --- uv --- #
+# Documentation is built on Python 3.13. Sphinx for 3.12 requires docutils<0.23,
+# which is affected by CVE-2026-144966.
+[tool.uv.dependency-groups]
+docs-lint = { requires-python = ">=3.13" }
+docs-build = { requires-python = ">=3.13" }
+docs-live = { requires-python = ">=3.13" }
 
 # --- Command line --- #
 [project.scripts]
@@ -246,14 +253,6 @@ ignore_rules = [
 report_level = "warning"
 ignore_paths = [
     "docs/build/*",
-]
-
-[tool.doc8]
-max-line-length = 100
-ignore = ["D000",]
-ignore_paths = [
-    "docs/build",
-    "docs/source/_static",
 ]
 
 [tool.sphinx-lint]

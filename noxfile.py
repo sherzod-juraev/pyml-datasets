@@ -270,8 +270,11 @@ def tests_min(session: nox.Session) -> None:
 def docs(session: nox.Session) -> None:
     """Check the documentation style, run its doctests and build it with warnings as errors."""
     _sync(session, "--extra", "cli", "--group", "docs")
-    session.run("sphinx-lint", _DOCS_SOURCE)
-    session.run("doc8", _DOCS_SOURCE)
+    session.run(
+        "sphinx-lint",
+        *("--enable", "line-too-long", "--max-line-length", "100"),
+        _DOCS_SOURCE,
+    )
     session.run("rstcheck", "--recursive", _DOCS_SOURCE)
     session.run("sphinx-build", "-b", "html", "-W", "--keep-going", "-E", _DOCS_SOURCE, _DOCS_HTML)
     session.run(
