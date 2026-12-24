@@ -87,7 +87,7 @@ group. The package has one extra, `cli`, with rich and rich-argparse for the com
 | `dev-package`   |               build (the wheel)                |
 | `dev-scripts`  |     rich and rich-argparse (for `scripts`)     |
 | `dev`           | all `dev-*` groups, scikit-learn and ucimlrepo |
-| `docs-lint`     |          doc8, rstcheck, sphinx-lint           |
+| `docs-lint`     |              rstcheck, sphinx-lint             |
 | `docs-build`    |        Sphinx, its theme and extensions        |
 | `docs`          |          `docs-lint` and `docs-build`          |
 | `docs-live`     |       `docs-build` and sphinx-autobuild        |
@@ -170,7 +170,7 @@ groups it needs.
 | `markdown`       |       3.13       | `md-lint`                   |                    rumdl: syntax and style of the Markdown files                     |
 | `tests`          | 3.12, 3.13, 3.14 | `dev-test`                  |                      pytest and the coverage of `pyml_datasets`                      |
 | `tests-min`      |       3.12       | `dev-test`                  | as `tests`, with the oldest supported NumPy, rich and rich-argparse installed on top |
-| `docs`           |       3.13       | `docs`                      |                    sphinx-lint, doc8, rstcheck, `sphinx-build -W`                    |
+| `docs`           |       3.13       | `docs`                      |                    sphinx-lint, rstcheck, `sphinx-build -W`                          |
 | `linkcheck`      |       3.13       | `docs-build`                |                 Sphinx linkcheck, validity of every link in the docs                 |
 | `markdown-links` |       3.13       | `md-links`                  |       lychee: external links of the Markdown files, not the links between them       |
 | `package`        |       3.13       | `dev-package`               |  builds the wheel, checks its contents, imports an installed copy, runs its command  |

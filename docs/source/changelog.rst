@@ -17,8 +17,8 @@ Changed
 - ``rich`` and ``rich-argparse`` are no longer installed with the package. They are the
   optional ``cli`` extra now, so a plain installation needs NumPy alone. The ``pyml-datasets``
   command and ``python -m pyml_datasets`` need the extra, for example
-  ``pip install "pyml-datasets[cli] @ git+https://github.com/sherzod-juraev/pyml-datasets.git"``. Loading the datasets
-  never used them.
+  ``pip install "pyml-datasets[cli] @ git+https://github.com/sherzod-juraev/pyml-datasets.git"``.
+  Loading the datasets never used them.
 
 0.22.0
 ------
